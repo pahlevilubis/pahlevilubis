@@ -26,7 +26,7 @@ Both were built for real banking projects, so the source stays private. The port
 | [Levi](https://github.com/pahlevilubis/Levi) | Android | Offline AI assistant for translating, documents and meeting notes |
 | [SuaraKu](https://github.com/pahlevilubis/SuaraKu) | Windows | Light video and audio editor: MP4 to MP3, voice-over on video |
 | [BersihKu](https://github.com/pahlevilubis/BersihKu) | Android | Finds junk files, large images and rarely used apps |
-| [BugarKu](https://github.com/pahlevilubis/BugarKu) | Android | Home workouts with illustrated moves and reminders |
+| [MasjidKu](https://github.com/pahlevilubis/MasjidKu) | Android TV | Mosque prayer-time display with adhan, iqamah and a PIN-protected phone panel |
 | [Irama](https://github.com/pahlevilubis/Irama) | Android | Offline music player for songs stored on the phone |
 
 These apps are built with AI assistance: I design the features, test them on my own devices and ship them through GitHub Actions.
